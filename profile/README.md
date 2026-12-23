@@ -65,4 +65,4 @@ Each repo runs its own issue tracker, and each repo's `ROADMAP.md` is its source
 
 ## Community
 
-[Discord](https://discord.gg/4WFU6fwPe) · [Telegram](https://t.me/Pactwright)
+[Discord](https://discord.com/invite/CpgrrhPeC) · [Telegram](https://t.me/Pactwright)
